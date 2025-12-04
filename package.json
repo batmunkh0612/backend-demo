@@ -1,0 +1,24 @@
+{
+  "name": "backend-demo",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/batmunkh0612/backend-demo#readme",
+  "bugs": {
+    "url": "https://github.com/batmunkh0612/backend-demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/batmunkh0612/backend-demo.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
